@@ -184,9 +184,6 @@ This project is part of a **two-model experiment** comparing BERT and RoBERTa on
 | Tokenizer | WordPiece | BPE |
 | Case | Uncased | Cased |
 | Max Length | 512 | 512 |
-
-> 📌 See [RoBERTa-AI-Human-Text-Classifier](https://github.com/israfilniloy/RoBERTa-AI-Human-Text-Classifier) for the companion experiment.
-
 ---
 
 ## ⚙️ Requirements
